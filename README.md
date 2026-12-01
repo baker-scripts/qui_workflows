@@ -122,6 +122,13 @@ A running qui-sync instance publishes this repo. Open qui-sync's Export tab, rev
 - [baker-scripts/StarrScripts](https://github.com/baker-scripts/StarrScripts) includes `qui-xseed.sh` for cross-seed automation.
 - [TRaSH-/qui_workflows](https://github.com/TRaSH-/qui_workflows) is the tier-based reference.
 
+## Development
+
+Run `pre-commit install` once per clone to install the commit and push hooks.
+
+- Commit hooks run the same lint, format, and validation checks as CI.
+- Run everything with `pre-commit run --all-files --hook-stage pre-push`.
+
 ## Contributing
 
 Issues and pull requests welcome. See the [contributing guidelines](https://github.com/baker-scripts/.github/blob/main/CONTRIBUTING.md), or [open an issue](https://github.com/baker-scripts/qui_workflows/issues) to discuss larger changes.
