@@ -8,7 +8,7 @@ QUI automation workflows for qBittorrent torrent lifecycle management.
 ## Rules
 - JSON files are qui automation exports (strip `instanceId`, `createdAt`, `updatedAt`)
 - Filenames match automation names
-- Sort order in filenames reflects execution order
+- `sortOrder` in each file sets the execution order; filenames carry no order
 - No PII — tracker names (myanonamouse, TorrentLeech) are public well-known names
 - Conventional commits
 
