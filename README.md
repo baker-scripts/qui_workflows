@@ -26,7 +26,7 @@ There is no configuration file. Behavior is set in each JSON file under `qbit/`.
 | `sortOrder` | Execution order. Later matching automations win on conflicting share limits. |
 | `intervalSeconds` | Run interval. Omitted means qui's default. |
 | `conditions.schemaVersion` | Always `"1"`. |
-| `conditions.<action>.condition` | Match tree for `tag`, `resume`, `shareLimits`, `speedLimits`, or `delete`. |
+| `conditions.<action>.condition` | Match tree for `tag`, `resume`, `recheck`, `shareLimits`, `speedLimits`, or `delete`. |
 
 Condition fields use seconds (`SEEDING_TIME`, `ADDED_ON_AGE`, `COMPLETION_ON`). `shareLimits.seedingTimeMinutes` uses minutes. Mixing them up gives very wrong behavior.
 
