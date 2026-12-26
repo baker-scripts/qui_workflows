@@ -2,7 +2,6 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Inlined house Renovate config — self-contained, public presets only.",
   "extends": ["config:best-practices", "github>baker-scripts/.github:renovate-automerge", ":dependencyDashboard", ":semanticCommits", ":enableVulnerabilityAlertsWithLabel(security)"],
-  "schedule": ["before 6am on sunday"],
   "timezone": "America/Chicago",
   "prHourlyLimit": 2, "prConcurrentLimit": 4,
   "labels": ["dependencies", "renovate"],
@@ -13,6 +12,6 @@
   "packageRules": [
     {"description": "Group GHA minor/patch/digest — automerge when CI green", "matchManagers": ["github-actions"], "matchUpdateTypes": ["minor","patch","digest","pin","pinDigest"], "groupName": "github-actions", "groupSlug": "github-actions", "semanticCommitType": "chore", "automerge": true}
   ],
-  "lockFileMaintenance": {"enabled": true, "schedule": ["before 6am on sunday"], "automerge": true, "automergeType": "branch"},
+  "lockFileMaintenance": {"enabled": true, "schedule": ["at any time"], "automerge": true, "automergeType": "branch"},
   "recreateWhen": "auto"
 }
